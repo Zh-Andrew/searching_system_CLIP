@@ -1,0 +1,7 @@
+.vscode/
+.venv/
+.DS_Store
+.csv
+.__pycache__/
+
+data/
